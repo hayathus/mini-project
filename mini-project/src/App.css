@@ -1,0 +1,49 @@
+body{
+  margin-left: 250px;
+  padding: 0;
+ background-color:white;
+}
+.navbar{
+  background-color: rgb(83, 223, 248);
+  color: white;
+   padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+.title {
+  text-align: center;
+  margin: 20px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 0 10px #f5e1e1;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+}
+button {
+  background: rgb(151, 245, 213);
+  color: white;
+  border: none;
+  padding: 8px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.remove {
+  background: lightgray;
+  color: black;
+}
